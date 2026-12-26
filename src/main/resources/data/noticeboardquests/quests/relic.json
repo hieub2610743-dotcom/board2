@@ -1,0 +1,5 @@
+{
+  "category": "RELIC",
+  "_comment": "Thêm nhiệm vụ Relic (hiếm) và bật categoryWeights.RELIC (ví dụ 3-5) trong config/noticeboardquests.json",
+  "quests": []
+}
