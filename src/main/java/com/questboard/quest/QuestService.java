@@ -446,7 +446,7 @@ public class QuestService {
                     entry.riddleSolved = true;
                     changed = true;
                     playSuccessSound(player);
-                    player.sendMessage(Text.literal("[Bảng Nhiệm Vụ] Đã tìm thấy manh mối của "" + def.title + ""! Quay lại bảng để nhận thưởng.").formatted(Formatting.GREEN), false);
+                    player.sendMessage(Text.literal("[Bảng Nhiệm Vụ] Đã tìm thấy manh mối của \"" + def.title + "\"! Quay lại bảng để nhận thưởng.").formatted(Formatting.GREEN), false);
                 }
             }
         }
